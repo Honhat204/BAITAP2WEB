@@ -169,7 +169,33 @@ tạo api back-end bằng nodered:
 - kết quả -
 
 - <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a62362f4-6d1c-40fc-b686-d0bb7fc9afdc" />
+2.7 Đã hiểu quá trình cài đặt các phần mềm và các thư viện:
+Sau khi hoàn thành toàn bộ các bước cài đặt và cấu hình hệ thống, em đã hiểu rõ hơn quy trình hoạt động của một ứng dụng web đầy đủ từ front-end đến back-end, cũng như cách các thành phần này giao tiếp với nhau thông qua API.
 
+Về phần cài đặt phần mềm và thư viện:
+Ban đầu, em gặp một chút khó khăn khi cài đặt Apache và Node.js vì phải cấu hình nhiều đường dẫn và file khác nhau, nhưng sau khi thực hiện lại theo hướng dẫn, em đã nắm được quy trình khá rõ ràng.
+Em hiểu được cách Apache web server hoạt động, cách chỉnh file httpd.conf và httpd-vhosts.conf để tạo website riêng theo tên miền của mình, đồng thời biết cách “fake IP” trong file hosts để truy cập bằng domain tự đặt.
+Khi chuyển sang Node.js và Node-RED, em nhận ra Node.js là môi trường chạy JavaScript phía server, còn Node-RED là công cụ hỗ trợ thiết kế luồng xử lý dữ liệu bằng giao diện trực quan, giúp xây dựng API nhanh và dễ quan sát hơn.
+Em cũng học được cách sử dụng nssm để chạy Node-RED như một service tự động, giúp hệ thống ổn định và tiện lợi hơn.
+
+Về phần tạo API backend bằng Node-RED:
+Em đã hiểu rõ cách tạo một API bằng việc sử dụng 4 node cơ bản gồm: HTTP In, Function, MSSQL Plus và HTTP Response.
+Mỗi node đóng vai trò riêng biệt trong quy trình xử lý dữ liệu: node HTTP In tiếp nhận yêu cầu từ client, node Function dùng để xử lý logic hoặc tham số, node MSSQL Plus truy vấn cơ sở dữ liệu SQL Server, và cuối cùng node HTTP Response gửi kết quả trả về cho trình duyệt.
+Qua phần này, em học được cách viết code trong node Function để tạo truy vấn động đến cơ sở dữ liệu.
+Ban đầu em chỉ truy vấn được một hàng dữ liệu, nhưng sau khi điều chỉnh, em đã hiểu cách lấy toàn bộ kết quả và trả về dạng JSON cho client.
+Nhờ vậy, em nắm được cách hoạt động của REST API trong Node-RED, cách kết nối CSDL MSSQL và cách debug luồng dữ liệu bằng node Debug.
+
+Về phần giao diện front-end và kết nối với back-end:
+Em đã tạo giao diện web gồm 3 file: index.html, nonghonhat.js và nonghonhat.css trong thư mục D:\Apache24\nonghonhat.
+Giao diện này có form nhập dữ liệu để người dùng gửi yêu cầu lên API Node-RED.
+Em dùng JavaScript để viết hàm fetch() gọi đến địa chỉ API, sau đó nhận phản hồi JSON và hiển thị lên trang web.
+Khi chạy thử, em nhận thấy quá trình trao đổi dữ liệu giữa front-end và back-end hoạt động chính xác: khi người dùng nhập thông tin, API được gọi, Node-RED truy vấn CSDL và kết quả hiển thị lên giao diện.
+Điều này giúp em hiểu rất rõ nguyên lý hoạt động của mô hình Client – Server trong thực tế.
+
+Tổng kết lại:
+Sau khi hoàn thành bài thực hành, em không chỉ nắm được các bước cài đặt phần mềm (Apache, Node.js, Node-RED, MSSQL) mà còn hiểu được cách các thành phần đó phối hợp với nhau trong một hệ thống hoàn chỉnh.
+Em cảm thấy đây là một bài thực hành rất hữu ích, giúp em hình dung rõ ràng quy trình xây dựng một ứng dụng web thực tế — từ việc cấu hình server, viết API đến thiết kế giao diện người dùng.
+Nếu có thời gian, em muốn mở rộng thêm phần front-end cho đẹp hơn và bổ sung thêm các API như thêm, sửa, xóa dữ liệu để hệ thống trở nên hoàn thiện và linh hoạt hơn.
 
 
 
